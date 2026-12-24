@@ -77,5 +77,8 @@
   },
   "devDependencies": {
     "@types/nodemailer": "^6.4.17"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }
