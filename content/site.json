@@ -10,10 +10,113 @@
     "description": "Cloud developer and cybersecurity enthusiast. Maker of MD → Docs and MD → Slides."
   },
   "hero": {
-    "eyebrow": "Moovendhan V · CyberTechMind",
-    "title": "I build tools that turn Markdown into finished work.",
-    "subtitle": "Cloud developer and cybersecurity enthusiast. Write once in plain text, then ship it as a document or a slide deck."
+    "title": "Hi, I’m Moovendhan.",
+    "subtitle": "I build web apps and cloud infrastructure on AWS, care about security, and write about it at CyberTechMind."
   },
+  "about": {
+    "photo": "/images/profile-pic.jpg",
+    "paragraphs": [
+      "I’m a web engineer focused on cybersecurity, AWS cloud development and scalable, high-performance applications.",
+      "At CyberTechMind I explore secure cloud architectures, simplify complex tech concepts and share practical solutions from real development work."
+    ]
+  },
+  "stack": [
+    {
+      "group": "Languages and frameworks",
+      "items": [
+        {
+          "name": "TypeScript",
+          "icon": "/icons/typescript.svg"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "/icons/javascript.svg"
+        },
+        {
+          "name": "Python",
+          "icon": "/icons/python.svg"
+        },
+        {
+          "name": "React",
+          "icon": "/icons/react.svg"
+        },
+        {
+          "name": "Next.js",
+          "icon": "/icons/nextjs.svg"
+        },
+        {
+          "name": "Node.js",
+          "icon": "/icons/nodejs.svg"
+        },
+        {
+          "name": "NestJS",
+          "icon": "/icons/nestjs.svg"
+        },
+        {
+          "name": "FastAPI",
+          "icon": "/icons/fastapi.svg"
+        },
+        {
+          "name": "GraphQL",
+          "icon": "/icons/graphql.svg"
+        }
+      ]
+    },
+    {
+      "group": "Cloud and DevOps",
+      "items": [
+        {
+          "name": "AWS",
+          "icon": "/icons/aws.svg"
+        },
+        {
+          "name": "Docker",
+          "icon": "/icons/docker.svg"
+        },
+        {
+          "name": "Kubernetes",
+          "icon": "/icons/kubernetes.svg"
+        },
+        {
+          "name": "Terraform",
+          "icon": "/icons/terraform.svg"
+        },
+        {
+          "name": "GitHub Actions",
+          "icon": "/icons/githubactions.svg"
+        },
+        {
+          "name": "Jenkins",
+          "icon": "/icons/jenkins.svg"
+        },
+        {
+          "name": "Nginx",
+          "icon": "/icons/nginx.svg"
+        },
+        {
+          "name": "Ubuntu",
+          "icon": "/icons/ubuntu.svg"
+        }
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "icon": "/icons/postgresql.svg"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "/icons/mongodb.svg"
+        },
+        {
+          "name": "Redis",
+          "icon": "/icons/redis.svg"
+        }
+      ]
+    }
+  ],
   "products": [
     {
       "name": "MD → Docs",
@@ -31,21 +134,35 @@
     },
     {
       "name": "MD → Slides",
-      "tagline": "Markdown to presentation slides.",
-      "description": "Write your talk in Markdown and present it as a slide deck.",
-      "features": [],
+      "tagline": "Your slides are just a Markdown file.",
+      "description": "An open-source slide tool synced to GitHub. Edit the .md file in your repo, push, and the deck updates itself.",
+      "features": [
+        "Live preview with cards, stats, timelines, code and Mermaid",
+        "Every deck is a file in Git you can review and roll back",
+        "Presenter view with notes, pen and timer",
+        "Share a view-only link or export one offline HTML file"
+      ],
       "url": "https://md2slides.cybertechmind.com/",
       "cta": "Open MD → Slides",
-      "image": ""
+      "image": "/products/md2slides.png"
     }
   ],
   "blog": {
-    "title": "Latest writing",
-    "count": 3
+    "title": "Blog",
+    "count": 5
   },
   "links": [
-    { "label": "GitHub", "url": "https://github.com/moovendhan-v" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/moovendhanv/" },
-    { "label": "Instagram", "url": "https://www.instagram.com/moovendhan_cybertechmind/" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/moovendhan-v"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/moovendhanv/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/moovendhan_cybertechmind/"
+    }
   ]
 }

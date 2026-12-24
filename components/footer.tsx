@@ -47,6 +47,7 @@ export default function Footer() {
       <div className="mx-auto max-w-5xl px-6 py-12">
         <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-zinc-400">
+            <Link href="/projects" className="hover:text-white">Projects</Link>
             <Link href="/youtube" className="hover:text-white">YouTube</Link>
             <Link href="/gallery" className="hover:text-white">Gallery</Link>
             {site.links.map((link) => (

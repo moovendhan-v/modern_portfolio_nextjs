@@ -20,7 +20,7 @@ This repository contains the source code for my personal portfolio website, buil
 - **Deployment:** Netlify
 
 ## ✏️ Editing the landing page
-All landing page text, products and social links live in `content/site.json`. Edit it, commit and redeploy.
+The home page is a single page: about, technologies, products, blog and contact. Its text, technologies, products and social links live in `content/site.json`; work history, education and certifications live in `app/data/about.ts`. Edit it, commit and redeploy.
 
 - **Add a product:** add an entry to `products`. Put its screenshot in `public/products/` and set `image`, or leave `image` empty.
 - **Add a logo:** put the file in `public/` and set `brand.logo`, for example `/logo.png`.

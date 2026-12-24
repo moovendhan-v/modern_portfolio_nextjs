@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { ThemeProvider } from '@/components/theme-provider';
 import Navbar from '@/components/navbar';
 import Footer from '@/components/footer';
-import { PostHogProvider } from '@/app/provider';
+import { Analytics } from '@/app/provider';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -163,17 +163,16 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className="bg-black text-white antialiased">
+    <html lang="en" className="scroll-smooth" data-scroll-behavior="smooth" suppressHydrationWarning>
+      <body className="bg-black font-[-apple-system,BlinkMacSystemFont,'SF_Pro_Text','Inter','Segoe_UI',sans-serif] text-white antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
         <ThemeProvider attribute="class" defaultTheme="dark">
           <Navbar />
-          <PostHogProvider>
-            {children}
-          </PostHogProvider>
+          {children}
+          <Analytics />
           <Footer />
         </ThemeProvider>
       </body>
