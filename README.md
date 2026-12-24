@@ -19,6 +19,13 @@ This repository contains the source code for my personal portfolio website, buil
 - **Backend:** API routes with Next.js
 - **Deployment:** Netlify
 
+## ✏️ Editing the landing page
+All landing page text, products and social links live in `content/site.json`. Edit it, commit and redeploy.
+
+- **Add a product:** add an entry to `products`. Put its screenshot in `public/products/` and set `image`, or leave `image` empty.
+- **Add a logo:** put the file in `public/` and set `brand.logo`, for example `/logo.png`.
+- **Blog posts:** pulled from Blogger and refreshed hourly. Needs `BLOGGER_BLOG_ID` and `GOOGLE_API_KEY`; the section is hidden without them.
+
 ## 📷 Here some captures
 
 ![image](https://github.com/user-attachments/assets/7672b202-d768-4b24-b639-8d324133bab9)

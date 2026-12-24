@@ -1,16 +1,16 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import Head from 'next/head'; // Import Head for metadata
 import { ThemeProvider } from '@/components/theme-provider';
 import Navbar from '@/components/navbar';
 import Footer from '@/components/footer';
 import { PostHogProvider } from '@/app/provider';
+import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Moovendhan V - The Cyber Tech Mind',
+  metadataBase: new URL(site.brand.url),
+  title: site.seo.title,
   authors: { url: 'https://profile.cybertechmind.com', name: 'Moovendhan V' },
-  description:
-    'Cloud developer and cybersecurity enthusiast. Helping readers stay safe online and simplifying tech concepts.',
+  description: site.seo.description,
   keywords: [
     'Freelance Cybersecurity Expert',
     'Freelance Cloud Developer',
@@ -83,10 +83,9 @@ export const metadata: Metadata = {
     apple: '/apple-touch-icon.png',
   },
   openGraph: {
-    title: 'Moovendhan V - The Cyber Tech Mind',
-    description:
-      'Cloud developer and cybersecurity enthusiast. Helping readers stay safe online and simplifying tech concepts.',
-    url: 'https://profile.cybertechmind.com',
+    title: site.seo.title,
+    description: site.seo.description,
+    url: site.brand.url,
     type: 'website',
     images: [
       {
@@ -144,10 +143,6 @@ export default function RootLayout({
       "@type": "Brand",
       "name": "Cyber Tech Mind"
     },
-    "alumniOf": {
-      "@type": "EducationalOrganization",
-      "name": "Your University Name"
-    },
     "offers": {
       "@type": "Service",
       "name": "Cybersecurity & Web Security Services",
@@ -169,14 +164,11 @@ export default function RootLayout({
 
   return (
     <html lang="en" suppressHydrationWarning>
-      <Head>
-        {/* ✅ Inject JSON-LD Structured Data for Google Cards */}
+      <body className="bg-black text-white antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-      </Head>
-      <body className="bg-black text-white">
         <ThemeProvider attribute="class" defaultTheme="dark">
           <Navbar />
           <PostHogProvider>

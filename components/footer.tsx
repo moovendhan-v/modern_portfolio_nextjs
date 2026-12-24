@@ -3,8 +3,8 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Github, Instagram, Linkedin } from "lucide-react";
 import Link from "next/link";
+import { site } from "@/lib/site";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -43,77 +43,45 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-black border-t border-white/10">
-      <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
-        {/* Footer Links */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 py-12">
-          <div>
-            <h4 className="text-lg font-semibold mb-4">About</h4>
-            <p className="text-gray-400">
-              Professional web developer and video editor with a passion for creating engaging digital experiences.
-            </p>
+    <footer className="border-t border-white/10">
+      <div className="mx-auto max-w-5xl px-6 py-12">
+        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+          <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-zinc-400">
+            <Link href="/youtube" className="hover:text-white">YouTube</Link>
+            <Link href="/gallery" className="hover:text-white">Gallery</Link>
+            {site.links.map((link) => (
+              <a key={link.url} href={link.url} target="_blank" rel="noreferrer" className="hover:text-white">
+                {link.label}
+              </a>
+            ))}
+            <a href={`mailto:${site.brand.email}`} className="hover:text-white">Email</a>
           </div>
           <div>
-            <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><Link href="/about" className="hover:text-blue-500">About</Link></li>
-              <li><Link href="/projects" className="hover:text-blue-500">Projects</Link></li>
-              <li><Link href="/blogs" className="hover:text-blue-500">Blog</Link></li>
-              <li><Link href="/youtube" className="hover:text-blue-500">YouTube</Link></li>
-              <li><Link href="/contact" className="hover:text-blue-500">Contact</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h4 className="text-lg font-semibold mb-4">Services</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li>Web Development</li>
-              <li>Video Editing</li>
-              <li>Content Creation</li>
-            </ul>
-          </div>
-          <div>
-            <h4 className="text-lg font-semibold mb-4">Newsletter</h4>
-            <p className="text-gray-400 mb-4">Subscribe to stay updated with latest projects and blogs.</p>
-            <div className="flex gap-2">
+            <form
+              className="flex gap-2"
+              onSubmit={(e) => {
+                e.preventDefault();
+                handleSubscribe();
+              }}
+            >
               <Input
+                type="email"
+                aria-label="Email for newsletter"
                 placeholder="Your email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="bg-white/5 border-white/10"
+                className="border-white/15 bg-transparent"
               />
-              <Button onClick={handleSubscribe} disabled={loading} className="bg-blue-600 hover:bg-blue-700">
+              <Button type="submit" variant="outline" disabled={loading}>
                 {loading ? "Subscribing..." : "Subscribe"}
               </Button>
-            </div>
-            {message && <p className="text-sm text-gray-300 mt-2">{message}</p>}
+            </form>
+            {message && <p role="status" className="mt-2 text-sm text-zinc-400">{message}</p>}
           </div>
         </div>
-
-        {/* Social Links */}
-        <div className="border-t border-white/10 py-8">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-4">
-              <Link href="https://github.com/moovendhan-v" target="_blank">
-                <Button variant="ghost" size="icon" className="hover:text-blue-500">
-                  <Github className="h-5 w-5" />
-                </Button>
-              </Link>
-              <Link href="https://linkedin.com/in/moovendhan-v" target="_blank">
-                <Button variant="ghost" size="icon" className="hover:text-blue-500">
-                  <Linkedin className="h-5 w-5" />
-                </Button>
-              </Link>
-              <Link href="https://www.instagram.com/moovendhan_cybertechmind/?hl=en" target="_blank">
-                <Button variant="ghost" size="icon" className="hover:text-blue-500">
-                  <Instagram className="h-5 w-5" />
-                </Button>
-              </Link>
-            </div>
-            <div className="text-gray-400">
-              © {new Date().getFullYear()} Moovendhan V. All rights reserved.
-            </div>
-          </div>
-        </div>
+        <p className="mt-10 text-sm text-zinc-600">
+          © {new Date().getFullYear()} Moovendhan V
+        </p>
       </div>
     </footer>
   );
