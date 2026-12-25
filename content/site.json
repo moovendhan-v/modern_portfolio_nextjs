@@ -1,0 +1,263 @@
+{
+  "profile": {
+    "name": "Moovendhan V",
+    "role": "AWS Cloud & Backend Engineer",
+    "intro": "I build cloud infrastructure, APIs and developer tools.",
+    "location": "Puducherry, India",
+    "email": "vmoovendhan3@gmail.com",
+    "url": "https://profile.cybertechmind.com",
+    "photo": "/images/hero.webp",
+    "contactPhoto": "/images/contact.webp"
+  },
+  "socials": {
+    "github": "https://github.com/moovendhan-v",
+    "linkedin": "https://www.linkedin.com/in/moovendhan-v/",
+    "youtube": "https://www.youtube.com/@moovendhanagri",
+    "blog": "https://www.cybertechmind.com/"
+  },
+  "projects": [
+    {
+      "name": "md2slides",
+      "description": "Turn Markdown into slides synced with GitHub.",
+      "href": "https://md2slides.cybertechmind.com/",
+      "image": "/images/slides.webp"
+    },
+    {
+      "name": "CyberTechMind",
+      "description": "Practical guides to AWS, security and backend development.",
+      "href": "https://www.cybertechmind.com/",
+      "image": "/images/blog.webp"
+    },
+    {
+      "name": "md2docs",
+      "description": "Convert Markdown to Word and PDF.",
+      "href": "https://md2docs.cybertechmind.com/dashboard",
+      "image": "/images/docs.webp"
+    },
+    {
+      "name": "TaskFlow",
+      "description": "Manage projects, sprints, team chat and docs in one place.",
+      "href": "https://taskflow.cybertechmind.com/",
+      "image": "/images/taskflow.webp"
+    }
+  ],
+  "about": {
+    "paragraphs": [
+      "I’m a backend and DevOps engineer working where cloud infrastructure, security and automation meet. I design AWS architectures, build CI/CD pipelines and write infrastructure as code with Terraform.",
+      "Outside of engineering I run CyberTechMind, where I break down cloud and security topics for a wider audience."
+    ],
+    "timeline": [
+      {
+        "title": "AWS Certified Solutions Architect – Associate",
+        "detail": "Amazon Web Services",
+        "period": "SAA-C03"
+      },
+      {
+        "title": "Junior web developer",
+        "detail": "Meyicloud",
+        "period": "2023 – Present"
+      },
+      {
+        "title": "Bachelor of Computer Applications",
+        "detail": "Pondicherry University",
+        "period": "2019 – 2022"
+      },
+      {
+        "title": "Web engineering",
+        "detail": "Selfmade Ninja Academy",
+        "period": "2022"
+      }
+    ]
+  },
+  "stack": [
+    {
+      "group": "Cloud and DevOps",
+      "items": [
+        {
+          "name": "AWS",
+          "icon": "/icons/aws.svg"
+        },
+        {
+          "name": "Terraform",
+          "icon": "/icons/terraform.svg"
+        },
+        {
+          "name": "Docker",
+          "icon": "/icons/docker.svg"
+        },
+        {
+          "name": "Kubernetes",
+          "icon": "/icons/kubernetes.svg"
+        },
+        {
+          "name": "GitHub Actions",
+          "icon": "/icons/githubactions.svg"
+        },
+        {
+          "name": "Jenkins",
+          "icon": "/icons/jenkins.svg"
+        },
+        {
+          "name": "Nginx",
+          "icon": "/icons/nginx.svg"
+        },
+        {
+          "name": "Ubuntu",
+          "icon": "/icons/ubuntu.svg"
+        }
+      ]
+    },
+    {
+      "group": "Backend and web",
+      "items": [
+        {
+          "name": "Node.js",
+          "icon": "/icons/nodejs.svg"
+        },
+        {
+          "name": "NestJS",
+          "icon": "/icons/nestjs.svg"
+        },
+        {
+          "name": "Python",
+          "icon": "/icons/python.svg"
+        },
+        {
+          "name": "FastAPI",
+          "icon": "/icons/fastapi.svg"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "/icons/typescript.svg"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "/icons/javascript.svg"
+        },
+        {
+          "name": "React",
+          "icon": "/icons/react.svg"
+        },
+        {
+          "name": "Next.js",
+          "icon": "/icons/nextjs.svg"
+        },
+        {
+          "name": "GraphQL",
+          "icon": "/icons/graphql.svg"
+        }
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "icon": "/icons/postgresql.svg"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "/icons/mongodb.svg"
+        },
+        {
+          "name": "Redis",
+          "icon": "/icons/redis.svg"
+        }
+      ]
+    }
+  ],
+  "gallery": {
+    "intro": "Lines of Code · A developer’s night, from dusk to dawn.",
+    "film": "/preview.mp4",
+    "items": [
+      {
+        "image": "/images/rain.webp",
+        "title": "Monsoon shift",
+        "alt": "Writing code at a roadside tea stall in the rain"
+      },
+      {
+        "image": "/images/server.webp",
+        "title": "Server aisle",
+        "alt": "A developer between two rows of server racks"
+      },
+      {
+        "image": "/images/metro.webp",
+        "title": "Last metro",
+        "alt": "An empty train carriage after a long day"
+      },
+      {
+        "image": "/images/code.webp",
+        "title": "After midnight",
+        "alt": "Typing at a desk under a reading lamp"
+      },
+      {
+        "image": "/images/roof.webp",
+        "title": "City lights",
+        "alt": "A portrait on the terrace at night"
+      },
+      {
+        "image": "/images/sunrise.webp",
+        "title": "Daybreak",
+        "alt": "Closing a laptop on the rooftop at sunrise"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "url": "https://youtu.be/G7ufm1K3i7U",
+      "title": "Featured video",
+      "description": "",
+      "image": ""
+    }
+  ],
+  "articles": [
+    {
+      "category": "AWS",
+      "title": "Run AWS locally with the AWS emulator",
+      "href": "https://www.cybertechmind.com/2026/11/aws-emulator-is-here-local-aws-with-no.html",
+      "image": "/images/aws.webp"
+    },
+    {
+      "category": "Backend",
+      "title": "My production TypeScript stack",
+      "href": "https://www.cybertechmind.com/2026/11/production-ready-typescript-full-stack-tech-stack.html",
+      "image": "/images/code.webp"
+    },
+    {
+      "category": "Tools",
+      "title": "From Markdown to slides with GitHub",
+      "href": "https://www.cybertechmind.com/2026/10/markdown-to-slides-github.html",
+      "image": "/images/slides.webp"
+    },
+    {
+      "category": "Tools",
+      "title": "Convert Markdown to Word and PDF",
+      "href": "https://www.cybertechmind.com/2026/07/markdown-to-word-pdf.html",
+      "image": "/images/docs.webp"
+    },
+    {
+      "category": "Backend",
+      "title": "When to use the HTTP QUERY method",
+      "href": "https://www.cybertechmind.com/2026/07/http-query-method-explained-rfc-10008.html",
+      "image": "/images/server.webp"
+    },
+    {
+      "category": "Backend",
+      "title": "Cursor or offset pagination?",
+      "href": "https://www.cybertechmind.com/2026/05/cursor-based-vs-offset-based-pagination.html",
+      "image": "/images/metro.webp"
+    },
+    {
+      "category": "Security",
+      "title": "JWT authentication with HTTP-only cookies",
+      "href": "https://www.cybertechmind.com/2025/12/secure-jwt-auth-http-only-cookies.html",
+      "image": "/images/roof.webp"
+    },
+    {
+      "category": "AWS",
+      "title": "Connect GitHub Actions to AWS with OIDC",
+      "href": "https://www.cybertechmind.com/2025/09/github-oidc-aws-terraform.html",
+      "image": "/images/sunrise.webp"
+    }
+  ]
+}

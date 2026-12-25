@@ -1,48 +1,59 @@
-// app/youtube/page.tsx
-import { YouTubeClient } from './youtube-client';
+import type { Metadata } from 'next';
+import { FiArrowUpRight } from 'react-icons/fi';
+import { FaYoutube } from 'react-icons/fa6';
+import { External, PageHeading, stagger } from '@/components/ui';
+import { content } from '@/lib/content';
+import type { Content } from '@/lib/schema';
 
-async function getYouTubeVideos() {
-  try {
-    // Use absolute URL with fallback for development
-    const baseUrl = process.env.NEXT_PUBLIC_APP_URL;
-    const res = await fetch(`${baseUrl}/api/youtube`, {
-      next: { revalidate: 3600 },
-      cache: 'force-cache',
-      headers: {
-        'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=59'
-      },
-      signal: AbortSignal.timeout(30000), // 30 second timeout
-    });
+export const metadata: Metadata = { title: 'YouTube' };
 
-    console.log('YouTube API response:',res, res.status, res.statusText);
-   
-    if (!res.ok) {
-      console.error('Failed to fetch videos:', res.status, res.statusText);
-      return [];
-    }
-    
-    const data = await res.json();
-    
-    // Check if data has a posts property that is an array
-    if (data && Array.isArray(data.posts)) {
-      return data.posts;
-    } else if (Array.isArray(data)) {
-      // Fallback for if the API returns an array directly
-      return data;
-    } else {
-      console.error('API did not return expected format:', data);
-      return [];
-    }
-    return data;
-  } catch (error) {
-    console.error('Error fetching YouTube videos:', error);
-    return [];
-  }
+type Video = Content['videos'][number];
+
+/** Handles youtu.be/ID, watch?v=ID and shorts/ID links. */
+function Thumbnail({ video }: { video: Video }) {
+  const url = new URL(video.url);
+  const id = url.searchParams.get('v') || url.pathname.split('/').filter(Boolean).pop();
+  return (
+    <div className="videoCover">
+      <img src={video.image || `https://i.ytimg.com/vi/${id}/hqdefault.jpg`} loading="lazy" alt="" />
+      <FaYoutube aria-hidden />
+    </div>
+  );
 }
 
-export default async function YouTubePage() {
-  const videos = await getYouTubeVideos();
-  console.log('YouTube videos:', videos);
-  
-  return <YouTubeClient videos={videos} />;
+export default function YouTube() {
+  const [first, ...more] = content.videos;
+  return (
+    <>
+      <PageHeading title="YouTube" info="Videos from my channel.">
+        <External className="btn" href={content.socials.youtube}>Visit channel <FiArrowUpRight /></External>
+      </PageHeading>
+      <section className="band section">
+        {first && (
+          <External className="movie glass enter" href={first.url}>
+            <Thumbnail video={first} />
+            <div className="videoInfo">
+              <small><FaYoutube /> YouTube</small>
+              <h2>{first.title}</h2>
+              {first.description && <p>{first.description}</p>}
+              <span className="btn">Watch on YouTube <FiArrowUpRight /></span>
+            </div>
+          </External>
+        )}
+        {more.length > 0 && (
+          <>
+            <h2 className="more">More videos</h2>
+            <div className="cards">
+              {more.map((video, i) => (
+                <External className="glass project enter" style={stagger(i)} key={video.url} href={video.url}>
+                  <Thumbnail video={video} />
+                  <div className="caption"><h3>{video.title} <FiArrowUpRight /></h3></div>
+                </External>
+              ))}
+            </div>
+          </>
+        )}
+      </section>
+    </>
+  );
 }

@@ -1,0 +1,22 @@
+.admin{max-width:900px;width:100%;margin-inline:auto}
+.admin>p{margin:14px 0 24px}
+.adminBar{position:sticky;top:10px;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:12px 18px;margin-bottom:26px;background:#141414ee}
+.adminBar>div span{display:block;font-size:13px;color:#999}
+.adminBar p{flex:1;min-width:180px;font-size:14px}
+.adminBar p.error{color:#ff8a80}
+.adminBar p a{text-decoration:underline}
+.admin button:disabled{opacity:.4;cursor:default;transform:none}
+.admin fieldset,.admin details{border:1px solid #ffffff26;border-radius:14px;padding:16px 18px;margin:0 0 16px;min-width:0}
+.admin legend,.admin summary{font-weight:620;cursor:pointer;padding-inline:4px}
+.admin label{display:grid;gap:6px;font-size:13px;color:#aaa;margin-top:12px}
+.admin input,.admin textarea{width:100%;font:inherit;font-size:15px;color:#f7f7f8;background:#111;border:1px solid #fff2;border-radius:9px;padding:10px 12px}
+.admin input:focus-visible,.admin textarea:focus-visible{outline:2px solid var(--accent)}
+.admin details details,.admin fieldset details{margin-top:16px}
+.upload{display:flex;gap:14px;align-items:center;margin-top:8px}
+.upload img{width:96px;height:64px;object-fit:contain;background:#000;border-radius:8px}
+.upload .small{margin:0}
+.upload input{font-size:13px;padding:7px}
+.entry{border-top:1px solid #ffffff1f;margin-top:16px;padding-top:12px}
+.entryBar{display:flex;gap:14px;align-items:center;font-size:14px}
+.entryBar span{margin-right:auto;font-weight:620}
+.admin .add{margin-top:16px;padding:8px 16px;border:1px solid #fff3;border-radius:9px}
