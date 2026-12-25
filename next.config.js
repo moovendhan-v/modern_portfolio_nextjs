@@ -1,22 +1,13 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  eslint: {
-    ignoreDuringBuilds: true,
+  // Keep old links working.
+  async redirects() {
+    return [
+      { source: '/about', destination: '/#about', permanent: false },
+      { source: '/projects', destination: '/#projects', permanent: false },
+      { source: '/blog', destination: '/blogs', permanent: false },
+    ];
   },
-  images: {
-    domains: [
-      'blogger.googleusercontent.com',
-      'www.notion.so',
-      'images.unsplash.com'
-    ],
-    minimumCacheTTL: 60,
-    dangerouslyAllowSVG: true,
-    unoptimized: process.env.NODE_ENV === 'development', // Disable optimization in development
-  },
-  experimental: {
-    workerThreads: false,
-    cpus: 1
-  }
 };
 
 module.exports = nextConfig;
